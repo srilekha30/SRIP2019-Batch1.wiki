@@ -1,6 +1,6 @@
 
 
-**Student Name: **  N Srilekha
+**Student Name:**  N Srilekha
 
 **Mentor Name:** Miss Sravanthi, Mr. Ayush
 
