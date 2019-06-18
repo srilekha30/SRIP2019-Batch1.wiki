@@ -6,7 +6,7 @@
 
 **Week of Internship:** 5
 
-**Activities: **Tried a lot n figuring out a way for run functionality.
+**Activities: ** Tried a lot n figuring out a way for run functionality.
 
 **Issues/Challenges:** I am not able to figure out how to use API for executing assembly language codes.
 
